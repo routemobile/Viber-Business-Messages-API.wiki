@@ -1,5 +1,3 @@
-**FAQ**
-
 **What is a Viber business message?**
 
 Viber business message is a transactional or promotional communication. It facilitates businesses to communicate with Viber users using the Viber platform.
